@@ -1,0 +1,9 @@
+{
+  "name": "ai-alert-classification",
+  "version": "2.2.0",
+  "description": "Enhanced classification for HeadsUp alerts without external AI dependencies",
+  "main": "src/main.js",
+  "dependencies": {
+    "node-appwrite": "^10.0.0"
+  }
+}

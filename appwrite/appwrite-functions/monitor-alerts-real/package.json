@@ -1,0 +1,13 @@
+{
+  "name": "monitor-alerts-real",
+  "version": "1.0.0",
+  "description": "Real internet monitoring with multi-source search",
+  "main": "index.js",
+  "dependencies": {
+    "node-appwrite": "^8.0.0",
+    "axios": "^1.6.0",
+    "rss-parser": "^3.13.0",
+    "cheerio": "^1.0.0-rc.12",
+    "@google/generative-ai": "^0.8.0"
+  }
+}

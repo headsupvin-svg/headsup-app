@@ -1,0 +1,10 @@
+{
+  "name": "process-alert-ai",
+  "version": "1.0.0",
+  "description": "Real Gemini AI processing for alerts",
+  "main": "index.js",
+  "dependencies": {
+    "@google/generative-ai": "^0.8.0",
+    "node-appwrite": "^8.0.0"
+  }
+}

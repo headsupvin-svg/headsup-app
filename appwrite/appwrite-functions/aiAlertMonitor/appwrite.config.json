@@ -1,0 +1,27 @@
+{
+    "projectId": "68d7869700103951f1ba",
+    "endpoint": "https://sfo.cloud.appwrite.io/v1",
+    "functions": [
+        {
+            "$id": "68d80a54003d53b28e4e",
+            "execute": [
+                "users",
+                "any"
+            ],
+            "name": "aiAlertMonitor",
+            "enabled": true,
+            "logging": true,
+            "runtime": "node-22",
+            "scopes": [
+                "users.read"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 15,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "specification": "s-0.5vcpu-512mb",
+            "path": "functions/aiAlertMonitor"
+        }
+    ]
+}
